@@ -1,5 +1,7 @@
 # Ders Atölyesi · Assessment Engine
 
+**Joint project by [Emre Yel](https://github.com/EmreYel141202) and [Beril Akoğuz](https://github.com/berilakoguz).**
+
 Grading, submission tracking and course navigation for a programming practice platform, with 17 automated checks.
 
 ## Run the checks
